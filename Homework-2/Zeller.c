@@ -15,3 +15,4 @@ int main(){
     int d = date % 100;
     Zeller(c, y, m, d);
 }
+/*这里注意zeller公式中把1月2月看成13月14月*/
